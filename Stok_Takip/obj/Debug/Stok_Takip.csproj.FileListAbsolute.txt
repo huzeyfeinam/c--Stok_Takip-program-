@@ -1,0 +1,10 @@
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\bin\Debug\Stok_Takip.exe.config
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\bin\Debug\Stok_Takip.exe
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\bin\Debug\Stok_Takip.pdb
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\obj\Debug\Stok_Takip.csprojResolveAssemblyReference.cache
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\obj\Debug\Stok_Takip.Form1.resources
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\obj\Debug\Stok_Takip.Properties.Resources.resources
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\obj\Debug\Stok_Takip.csproj.GenerateResource.Cache
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\obj\Debug\Stok_Takip.exe
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\obj\Debug\Stok_Takip.pdb
+c:\users\huzey\onedrive\belgeler\visual studio 2012\Projects\Stok_Takip\Stok_Takip\obj\Debug\Stok_Takip.Form2.resources
